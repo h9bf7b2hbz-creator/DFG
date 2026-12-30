@@ -1,0 +1,22 @@
+DFG: COMO INSTALAR
+
+iPhone
+O app Arquivos apenas pré-visualiza o HTML e não o executa. É preciso publicar a pasta em um endereço HTTPS.
+1. Descompacte o ZIP e envie os arquivos para uma hospedagem estática HTTPS (GitHub Pages, Netlify, Cloudflare Pages). Só o programa vai para lá; seus dados ficam no iPhone.
+2. Abra o endereço no Safari, toque em Compartilhar > Adicionar à Tela de Início.
+3. Abra pelo ícone com internet uma vez. Depois funciona offline.
+Use sempre o mesmo lugar (ícone OU Safari): no iPhone os dados dos dois são separados. Para mudar, use backup e restauração.
+
+Computador
+Abra o HTML em um navegador atual (testado só em Chromium, via servidor local).
+
+Primeiro uso
+Crie a senha, guarde a chave de recuperação e, em Cartões > Editar, informe fechamento e limite.
+
+Siri com Atalhos (alternativa, não testada; não é integração nativa)
+1. Novo atalho chamado "Registrar despesa no DFG".
+2. Ação "Ditar texto".
+3. Ação "Codificar URL" com o texto ditado.
+4. Ação "Texto": https://SEU-ENDERECO/DEPARTAMENTO_FINANCEIRO_GUILHERME.html#cmd=[Texto codificado]
+5. Ação "Abrir URLs".
+Você desbloqueia o app, revisa e confirma. Como o atalho abre no Safari, use o DFG pelo Safari se quiser usar a Siri.
